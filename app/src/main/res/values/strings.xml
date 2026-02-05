@@ -13,4 +13,9 @@
     <string name="_2">2</string>
     <string name="_1">1</string>
     <string name="result">0</string>
+    <string name="multiple">×</string>
+    <string name="_9">9</string>
+    <string name="_8">8</string>
+    <string name="x">✕</string>
+    <string name="calculator">CALCULATOR</string>
 </resources>
